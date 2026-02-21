@@ -1,0 +1,135 @@
+:root {
+    --bg: #0b1020;
+    --panel: #0f172a;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent2: #a78bfa;
+    --border: rgba(148, 163, 184, 0.18);
+  }
+  
+  html, body {
+    background: var(--bg) !important;
+  }
+  
+  .swagger-ui, .swagger-ui * {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial !important;
+  }
+  
+  .swagger-ui .topbar {
+    background: linear-gradient(90deg, rgba(56,189,248,0.18), rgba(167,139,250,0.18)) !important;
+    border-bottom: 1px solid var(--border) !important;
+  }
+  
+  .swagger-ui .topbar .download-url-wrapper {
+    display: none !important;
+  }
+  
+  .swagger-ui .topbar-wrapper::before {
+    content: "CustomerLens Lite";
+    color: var(--text);
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.2px;
+    margin-right: 16px;
+  }
+  
+  .swagger-ui .topbar-wrapper::after {
+    content: "Customer impact first. Release aware investigation.";
+    color: var(--muted);
+    font-weight: 500;
+    font-size: 12px;
+    margin-left: 10px;
+  }
+  
+  .swagger-ui .scheme-container {
+    background: rgba(15, 23, 42, 0.65) !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: none !important;
+    border-radius: 14px !important;
+  }
+  
+  .swagger-ui .info {
+    background: rgba(15, 23, 42, 0.65) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 18px !important;
+    padding: 18px !important;
+  }
+  
+  .swagger-ui .info .title {
+    color: var(--text) !important;
+    font-size: 28px !important;
+  }
+  
+  .swagger-ui .info .description, .swagger-ui .info p, .swagger-ui .info li {
+    color: var(--muted) !important;
+  }
+  
+  .swagger-ui .opblock {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+  }
+  
+  .swagger-ui .opblock .opblock-summary {
+    border-bottom: 1px solid var(--border) !important;
+  }
+  
+  .swagger-ui .opblock-tag {
+    color: var(--text) !important;
+  }
+  
+  .swagger-ui .opblock-summary-description {
+    color: var(--muted) !important;
+  }
+  
+  .swagger-ui .opblock.opblock-get .opblock-summary-method {
+    background: rgba(56,189,248,0.22) !important;
+    color: var(--text) !important;
+  }
+  
+  .swagger-ui .opblock.opblock-post .opblock-summary-method {
+    background: rgba(167,139,250,0.22) !important;
+    color: var(--text) !important;
+  }
+  
+  .swagger-ui .btn.execute {
+    background: linear-gradient(90deg, rgba(56,189,248,0.75), rgba(167,139,250,0.75)) !important;
+    border: none !important;
+    color: #06101a !important;
+    font-weight: 700 !important;
+    border-radius: 12px !important;
+  }
+  
+  .swagger-ui input, .swagger-ui select, .swagger-ui textarea {
+    background: rgba(2, 6, 23, 0.6) !important;
+    border: 1px solid var(--border) !important;
+    color: var(--text) !important;
+    border-radius: 10px !important;
+  }
+  
+  .swagger-ui .model-box, .swagger-ui section.models {
+    background: rgba(15, 23, 42, 0.55) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 16px !important;
+  }
+  
+  .swagger-ui .parameters-col_name, .swagger-ui .response-col_status {
+    color: var(--text) !important;
+  }
+  
+  .swagger-ui table thead tr th {
+    color: var(--muted) !important;
+  }
+  
+  .swagger-ui .responses-inner {
+    background: rgba(2, 6, 23, 0.35) !important;
+    border-radius: 14px !important;
+    border: 1px solid var(--border) !important;
+  }
+  
+  .swagger-ui .highlight-code {
+    background: rgba(2, 6, 23, 0.6) !important;
+    border-radius: 14px !important;
+  }
